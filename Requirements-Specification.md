@@ -91,3 +91,26 @@ For the correct operation of the system requires the use of browsers compatible 
 
 ## Representation of an interface through a Wireframe
 ![](https://user-images.githubusercontent.com/28373036/29746362-9a70d77c-8aa5-11e7-8309-8b9b6bb22a00.png)
+
+## Functional Requirements
+### Registry
+1. The system will allow to register new users
+### Simulation
+2. The system will allow the selection of the different configuration options within the system
+3. The system will provide an assistant, who will guide the user through the system
+4. The system will allow the input of data, to establish the parameters of the simulation
+5. The system will provide introductory information to the physical phenomenon
+6. The system will provide information related to the equipment being used in the simulation
+7. The system will allow the simulation of the physical phenomenon, through 3D animations, 2D
+### Reports
+8. The system will save the data obtained from the simulation
+9. The system will allow to print the data obtained from the simulation
+### Evaluation
+10. The system will allow self-evaluation to the user
+
+
+## Non-Functional Requirements
+1. The system must have availability 24 hours a month, since it is uploaded to the server
+2. The system must work on different types of operating systems and hardware platforms
+3. The system must support the handling of a large amount of information during its process
+4. The system should be easy to use, with intuitive aids and interfaces
