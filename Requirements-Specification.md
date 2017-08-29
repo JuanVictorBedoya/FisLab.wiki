@@ -24,8 +24,7 @@ Development Team They are defined by the participants in the development of grad
 * • The system must be exposed in Spanish language
 * • The system must validate that users correctly perform the orders that are exposed to them.
 * • The system must, through graphic objects, represent elements used in the laboratory classes.
-* • The system must notify the user when performing the order
-* • The system must notify the user when the order is wrong.
+* • The system must allow the selection of different experiments.
 * • The system must allow a new user to be registered
 * • The system must be able to obtain a report of the results obtained.
 * • The system must allow users to perform self-assessment
