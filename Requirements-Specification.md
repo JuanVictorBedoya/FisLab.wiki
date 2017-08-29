@@ -109,7 +109,12 @@ For the correct operation of the system requires the use of browsers compatible 
 
 
 ## Non-Functional Requirements
-1. The system must have availability 24 hours a month, since it is uploaded to the server
-2. The system must work on different types of operating systems and hardware platforms
-3. The system must support the handling of a large amount of information during its process
-4. The system should be easy to use, with intuitive aids and interfaces
+*Environment: The presentation of information should be done using different tools such as text and images, which capture the student's attention.
+
+*Implementation: The display format must be consistent for all functions that are implemented. An application design should be easy to manage and maintain.
+
+*Performance: The performance of the software depends on the response time you have. The duration of the response time affects the interaction of the user with the application, if it is too long it could lose the attention of the subject studied.
+
+*Availability: The application must be available to any user when they wish or consider it necessary.
+
+*Reliability: The software must guarantee to the user true information, as well as, a correct execution and operation, with low probability of failure.
