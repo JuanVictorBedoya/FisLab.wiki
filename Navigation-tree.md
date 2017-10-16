@@ -1,0 +1,16 @@
+/
+...informacion
+   acerca-de
+   login
+   registro
+   perfil
+   temas
+      /:id/introduccion
+      /:id/esquema
+         /funcion
+         /partes
+         /montaje
+      /:id/simulacion
+         /resultados
+      /:id/evaluacion
+         /resultados
