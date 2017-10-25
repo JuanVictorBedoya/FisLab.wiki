@@ -90,6 +90,12 @@ Content:
 
     Required: id=[string]
 
+**Headers**
+
+    Content-Type: application/json
+
+    Authorization: Bearer<ACCES_TOKEN>
+
 **Success Response**
 
 Code: 200
