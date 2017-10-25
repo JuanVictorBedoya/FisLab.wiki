@@ -6,9 +6,10 @@ This is the main routes that user can signin, signup and view profile
 
 ### Signup for new user
 
-* **Title:**
+**Title:**
         Create
-* **URL:** /api/account/create
+**URL:**
+        /api/account/create
 * **Method:** POST
 * **Data Params:** `{
 					firstName: { required: true, type: 'string', alphaSpace: true },
