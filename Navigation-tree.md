@@ -1,10 +1,10 @@
 * /
-* ...informacion
-*    acerca-de
-*    login
-*    registro
-*    perfil
-*    temas
+*    /informacion
+*    /acerca-de
+*    /login
+*    /registro
+*    /perfil
+*    /temas
 *       /:id/introduccion
 *       /:id/esquema
 *          /funcion
