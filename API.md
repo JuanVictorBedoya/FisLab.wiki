@@ -40,3 +40,32 @@ Example
     "company": "Labrandero",
 }
 ```
+
+**Success Response**
+
+Code: 200
+
+Content:
+
+```json
+{
+    "user":
+        {
+            "id": "SESION_ID",
+            "status": "USER_STATUS"
+        }
+}
+```
+
+**Error Response**
+
+Code: 406 NOT ACCEPTABLE
+
+Content:
+
+```json
+{
+    "status": 406,
+    "message": "ERROR_MESSAGE"
+}
+```
