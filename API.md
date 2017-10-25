@@ -5,17 +5,26 @@ The back-end API layer
 This is the main routes that user can signin, signup and view profile
 
 ### Signup for new user
-
-**Title:**
 ***
 
-        Create
+**Title:**
+
+    Create
+
 **URL:**
-        /api/account/create
-* **Method:** POST
-* **Data Params:** `{
-					firstName: { required: true, type: 'string', alphaSpace: true },
-					lastName: { required: true, type: 'string', alphaSpace: true },
-					email: { required: true, email: true },
-					company: { type: 'string', alphanumeric: true },
-				}`
+
+    /api/account/create
+
+**Method:**
+
+    POST
+
+**Data Params:**
+
+```json
+{
+    firstName: { required: true, type: 'string', alphaSpace: true },
+    lastName: { required: true, type: 'string', alphaSpace: true },
+    email: { required: true, email: true },
+    company: { type: 'string', alphanumeric: true },
+}
