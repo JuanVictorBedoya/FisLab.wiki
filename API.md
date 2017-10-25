@@ -7,19 +7,19 @@ This is the main routes that user can signin, signup and view profile
 ### Signup for new user
 ***
 
-**Title:**
+**Title**
 
     Create
 
-**URL:**
+**URL**
 
     /api/account/create
 
-**Method:**
+**Method**
 
     POST
 
-**Data Params:**
+**Data Params**
 
 ```json
 {
@@ -66,6 +66,51 @@ Content:
 ```json
 {
     "status": 406,
+    "message": "ERROR_MESSAGE"
+}
+```
+## Simulation services
+
+### Load simulation data
+***
+
+**Title**
+
+    Show
+
+**URL**
+
+    /api/topics/:id/simulation/show
+
+**Method**
+
+    GET
+
+**URL Params**
+
+    Required: id=[string]
+
+**Success Response**
+
+Code: 200
+
+Content:
+
+```json
+{
+    "simulation": "DATA"
+}
+```
+
+**Error Response**
+
+Code: 401 UNAUTHORIZED
+
+Content:
+
+```json
+{
+    "status": 401,
     "message": "ERROR_MESSAGE"
 }
 ```
