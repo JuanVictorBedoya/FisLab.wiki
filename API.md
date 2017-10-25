@@ -6,7 +6,8 @@ This is the main routes that user can signin, signup and view profile
 
 ### Signup for new user
 
-* **Title:** Create
+* **Title:**
+        Create
 * **URL:** /api/account/create
 * **Method:** POST
 * **Data Params:** `{
