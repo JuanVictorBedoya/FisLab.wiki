@@ -23,8 +23,20 @@ This is the main routes that user can signin, signup and view profile
 
 ```json
 {
-    firstName: { required: true, type: 'string', alphaSpace: true },
-    lastName: { required: true, type: 'string', alphaSpace: true },
-    email: { required: true, email: true },
-    company: { type: 'string', alphanumeric: true },
+    "firstName": { "required": true, "type": "string" },
+    "lastName": { "required": true, "type": "string" },
+    "email": { "required": true, "email": true },
+    "company": { "type": "string", "alphanumeric": true },
 }
+```
+
+Example
+
+```json
+{
+    "firstName": "Juan Carlos",
+    "lastName": "Labrandero",
+    "email": "jucarlos@labrandero.com",
+    "company": "Labrandero",
+}
+```
